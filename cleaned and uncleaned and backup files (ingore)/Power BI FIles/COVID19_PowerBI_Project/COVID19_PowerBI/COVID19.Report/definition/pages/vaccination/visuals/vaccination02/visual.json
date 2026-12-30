@@ -1,0 +1,142 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+ "name": "vaccination02",
+ "position": {
+  "x": 644,
+  "y": 112,
+  "z": 2,
+  "width": 302,
+  "height": 96,
+  "tabOrder": 2
+ },
+ "visual": {
+  "visualType": "card",
+  "query": {
+   "queryState": {
+    "Values": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Second Doses"
+        }
+       },
+       "queryRef": "FactCases.Second Doses",
+       "nativeQueryRef": "Second Doses"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Second Doses'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "general": [
+    {
+     "properties": {
+      "altText": {
+       "expr": {
+        "Literal": {
+         "Value": "'Second Doses'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "border": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "color": {
+       "solid": {
+        "color": {
+         "expr": {
+          "Literal": {
+           "Value": "'#2E8B57'"
+          }
+         }
+        }
+       }
+      },
+      "radius": {
+       "expr": {
+        "Literal": {
+         "Value": "10D"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "objects": {
+   "labels": [
+    {
+     "properties": {
+      "color": {
+       "solid": {
+        "color": {
+         "expr": {
+          "Literal": {
+           "Value": "'#2E8B57'"
+          }
+         }
+        }
+       }
+      },
+      "fontSize": {
+       "expr": {
+        "Literal": {
+         "Value": "24D"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "categoryLabels": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "false"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

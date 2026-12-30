@@ -1,0 +1,152 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+ "name": "overview09",
+ "position": {
+  "x": 650,
+  "y": 475,
+  "z": 9,
+  "width": 610,
+  "height": 233,
+  "tabOrder": 9
+ },
+ "visual": {
+  "visualType": "clusteredColumnChart",
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimDate"
+          }
+         },
+         "Property": "YearMonth"
+        }
+       },
+       "queryRef": "DimDate.YearMonth",
+       "nativeQueryRef": "YearMonth"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "New Cases"
+        }
+       },
+       "queryRef": "FactCases.New Cases",
+       "nativeQueryRef": "New Cases"
+      }
+     ]
+    }
+   },
+   "sortDefinition": {
+    "sort": [
+     {
+      "field": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Entity": "DimDate"
+         }
+        },
+        "Property": "YearMonth"
+       }
+      },
+      "direction": "Ascending"
+     }
+    ]
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'New cases by month'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "general": [
+    {
+     "properties": {
+      "altText": {
+       "expr": {
+        "Literal": {
+         "Value": "'New cases by month'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "objects": {
+   "dataPoint": [
+    {
+     "properties": {
+      "fill": {
+       "solid": {
+        "color": {
+         "expr": {
+          "Literal": {
+           "Value": "'#0B6E99'"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ],
+   "labels": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "false"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "valueAxis": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+ "name": "vaccination05",
+ "position": {
+  "x": 850,
+  "y": 218,
+  "z": 5,
+  "width": 410,
+  "height": 247,
+  "tabOrder": 5
+ },
+ "visual": {
+  "visualType": "donutChart",
+  "query": {
+   "queryState": {
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "CoviShield Doses"
+        }
+       },
+       "queryRef": "FactCases.CoviShield Doses",
+       "nativeQueryRef": "CoviShield Doses"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Covaxin Doses"
+        }
+       },
+       "queryRef": "FactCases.Covaxin Doses",
+       "nativeQueryRef": "Covaxin Doses"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Sputnik V Doses"
+        }
+       },
+       "queryRef": "FactCases.Sputnik V Doses",
+       "nativeQueryRef": "Sputnik V Doses"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Doses by vaccine'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "general": [
+    {
+     "properties": {
+      "altText": {
+       "expr": {
+        "Literal": {
+         "Value": "'Doses by vaccine'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "objects": {
+   "legend": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "position": {
+       "expr": {
+        "Literal": {
+         "Value": "'Bottom'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "labels": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "labelStyle": {
+       "expr": {
+        "Literal": {
+         "Value": "'Percent of total'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

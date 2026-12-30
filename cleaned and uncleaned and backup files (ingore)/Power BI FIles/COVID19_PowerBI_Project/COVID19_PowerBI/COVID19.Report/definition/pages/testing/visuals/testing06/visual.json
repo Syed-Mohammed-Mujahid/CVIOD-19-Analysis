@@ -1,0 +1,205 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+ "name": "testing06",
+ "position": {
+  "x": 20,
+  "y": 475,
+  "z": 6,
+  "width": 620,
+  "height": 233,
+  "tabOrder": 6
+ },
+ "visual": {
+  "visualType": "tableEx",
+  "query": {
+   "queryState": {
+    "Values": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimState"
+          }
+         },
+         "Property": "State"
+        }
+       },
+       "queryRef": "DimState.State",
+       "nativeQueryRef": "State"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Samples Tested"
+        }
+       },
+       "queryRef": "FactCases.Samples Tested",
+       "nativeQueryRef": "Samples Tested"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Positive Tests"
+        }
+       },
+       "queryRef": "FactCases.Positive Tests",
+       "nativeQueryRef": "Positive Tests"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Positivity Rate"
+        }
+       },
+       "queryRef": "FactCases.Positivity Rate",
+       "nativeQueryRef": "Positivity Rate"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Last Positive Report"
+        }
+       },
+       "queryRef": "FactCases.Last Positive Report",
+       "nativeQueryRef": "Last Positive Report"
+      }
+     ]
+    }
+   },
+   "sortDefinition": {
+    "sort": [
+     {
+      "field": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Entity": "FactCases"
+         }
+        },
+        "Property": "Samples Tested"
+       }
+      },
+      "direction": "Descending"
+     }
+    ]
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Testing by state: check the report date'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "general": [
+    {
+     "properties": {
+      "altText": {
+       "expr": {
+        "Literal": {
+         "Value": "'Testing by state: check the report date'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "objects": {
+   "columnHeaders": [
+    {
+     "properties": {
+      "fontColor": {
+       "solid": {
+        "color": {
+         "expr": {
+          "Literal": {
+           "Value": "'#FFFFFF'"
+          }
+         }
+        }
+       }
+      },
+      "backColor": {
+       "solid": {
+        "color": {
+         "expr": {
+          "Literal": {
+           "Value": "'#102A43'"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ],
+   "values": [
+    {
+     "properties": {
+      "backColorSecondary": {
+       "solid": {
+        "color": {
+         "expr": {
+          "Literal": {
+           "Value": "'#EEF3F8'"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ],
+   "grid": [
+    {
+     "properties": {
+      "rowPadding": {
+       "expr": {
+        "Literal": {
+         "Value": "3L"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

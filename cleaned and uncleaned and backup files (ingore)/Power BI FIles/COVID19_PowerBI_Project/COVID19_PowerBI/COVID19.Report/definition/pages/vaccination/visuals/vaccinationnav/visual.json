@@ -1,0 +1,15 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+ "name": "vaccinationnav",
+ "position": {
+  "x": 20,
+  "y": 70,
+  "z": 60,
+  "width": 620,
+  "height": 36,
+  "tabOrder": 60
+ },
+ "visual": {
+  "visualType": "pageNavigator"
+ }
+}

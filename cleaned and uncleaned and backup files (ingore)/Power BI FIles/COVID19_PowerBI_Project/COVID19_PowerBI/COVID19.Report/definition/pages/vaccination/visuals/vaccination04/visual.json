@@ -1,0 +1,170 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+ "name": "vaccination04",
+ "position": {
+  "x": 20,
+  "y": 218,
+  "z": 4,
+  "width": 820,
+  "height": 247,
+  "tabOrder": 4
+ },
+ "visual": {
+  "visualType": "lineChart",
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimDate"
+          }
+         },
+         "Property": "Date"
+        }
+       },
+       "queryRef": "DimDate.Date",
+       "nativeQueryRef": "Date"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Total Doses"
+        }
+       },
+       "queryRef": "FactCases.Total Doses",
+       "nativeQueryRef": "Total Doses"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "First Doses"
+        }
+       },
+       "queryRef": "FactCases.First Doses",
+       "nativeQueryRef": "First Doses"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Second Doses"
+        }
+       },
+       "queryRef": "FactCases.Second Doses",
+       "nativeQueryRef": "Second Doses"
+      }
+     ]
+    }
+   },
+   "sortDefinition": {
+    "sort": [
+     {
+      "field": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Entity": "DimDate"
+         }
+        },
+        "Property": "Date"
+       }
+      },
+      "direction": "Ascending"
+     }
+    ]
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Cumulative doses (sum of states)'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "general": [
+    {
+     "properties": {
+      "altText": {
+       "expr": {
+        "Literal": {
+         "Value": "'Cumulative doses (sum of states)'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "objects": {
+   "legend": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "position": {
+       "expr": {
+        "Literal": {
+         "Value": "'Top'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "lineStyles": [
+    {
+     "properties": {
+      "strokeWidth": {
+       "expr": {
+        "Literal": {
+         "Value": "3L"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+ "name": "vaccination07",
+ "position": {
+  "x": 850,
+  "y": 475,
+  "z": 7,
+  "width": 410,
+  "height": 233,
+  "tabOrder": 7
+ },
+ "visual": {
+  "visualType": "donutChart",
+  "query": {
+   "queryState": {
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Male Doses"
+        }
+       },
+       "queryRef": "FactCases.Male Doses",
+       "nativeQueryRef": "Male Doses"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Female Doses"
+        }
+       },
+       "queryRef": "FactCases.Female Doses",
+       "nativeQueryRef": "Female Doses"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Transgender Doses"
+        }
+       },
+       "queryRef": "FactCases.Transgender Doses",
+       "nativeQueryRef": "Transgender Doses"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Doses by gender'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "general": [
+    {
+     "properties": {
+      "altText": {
+       "expr": {
+        "Literal": {
+         "Value": "'Doses by gender'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "objects": {
+   "legend": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "position": {
+       "expr": {
+        "Literal": {
+         "Value": "'Bottom'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "labels": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "labelStyle": {
+       "expr": {
+        "Literal": {
+         "Value": "'Percent of total'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

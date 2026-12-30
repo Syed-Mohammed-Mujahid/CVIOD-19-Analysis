@@ -1,0 +1,87 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+ "name": "states07",
+ "position": {
+  "x": 760,
+  "y": 3,
+  "z": 50,
+  "width": 240,
+  "height": 58,
+  "tabOrder": 7
+ },
+ "visual": {
+  "visualType": "slicer",
+  "query": {
+   "queryState": {
+    "Values": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimState"
+          }
+         },
+         "Property": "State"
+        }
+       },
+       "queryRef": "DimState.State",
+       "nativeQueryRef": "State"
+      }
+     ]
+    }
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'State'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "general": [
+    {
+     "properties": {
+      "altText": {
+       "expr": {
+        "Literal": {
+         "Value": "'State'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "objects": {
+   "data": [
+    {
+     "properties": {
+      "mode": {
+       "expr": {
+        "Literal": {
+         "Value": "'Dropdown'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

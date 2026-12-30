@@ -1,0 +1,156 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+ "name": "overview06",
+ "position": {
+  "x": 20,
+  "y": 218,
+  "z": 6,
+  "width": 620,
+  "height": 247,
+  "tabOrder": 6
+ },
+ "visual": {
+  "visualType": "lineChart",
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimDate"
+          }
+         },
+         "Property": "Date"
+        }
+       },
+       "queryRef": "DimDate.Date",
+       "nativeQueryRef": "Date"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Confirmed Cases"
+        }
+       },
+       "queryRef": "FactCases.Confirmed Cases",
+       "nativeQueryRef": "Confirmed Cases"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Recovered Cases"
+        }
+       },
+       "queryRef": "FactCases.Recovered Cases",
+       "nativeQueryRef": "Recovered Cases"
+      }
+     ]
+    }
+   },
+   "sortDefinition": {
+    "sort": [
+     {
+      "field": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Entity": "DimDate"
+         }
+        },
+        "Property": "Date"
+       }
+      },
+      "direction": "Ascending"
+     }
+    ]
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Cumulative confirmed and recovered cases'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "general": [
+    {
+     "properties": {
+      "altText": {
+       "expr": {
+        "Literal": {
+         "Value": "'Cumulative confirmed and recovered cases'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "objects": {
+   "legend": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "position": {
+       "expr": {
+        "Literal": {
+         "Value": "'Top'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "lineStyles": [
+    {
+     "properties": {
+      "strokeWidth": {
+       "expr": {
+        "Literal": {
+         "Value": "3L"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

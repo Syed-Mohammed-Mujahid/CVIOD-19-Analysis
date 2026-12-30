@@ -1,0 +1,142 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+ "name": "testing04",
+ "position": {
+  "x": 20,
+  "y": 218,
+  "z": 4,
+  "width": 620,
+  "height": 247,
+  "tabOrder": 4
+ },
+ "visual": {
+  "visualType": "areaChart",
+  "query": {
+   "queryState": {
+    "Category": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimDate"
+          }
+         },
+         "Property": "Date"
+        }
+       },
+       "queryRef": "DimDate.Date",
+       "nativeQueryRef": "Date"
+      }
+     ]
+    },
+    "Y": {
+     "projections": [
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Samples Tested"
+        }
+       },
+       "queryRef": "FactCases.Samples Tested",
+       "nativeQueryRef": "Samples Tested"
+      }
+     ]
+    }
+   },
+   "sortDefinition": {
+    "sort": [
+     {
+      "field": {
+       "Column": {
+        "Expression": {
+         "SourceRef": {
+          "Entity": "DimDate"
+         }
+        },
+        "Property": "Date"
+       }
+      },
+      "direction": "Ascending"
+     }
+    ]
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'Cumulative samples tested'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "general": [
+    {
+     "properties": {
+      "altText": {
+       "expr": {
+        "Literal": {
+         "Value": "'Cumulative samples tested'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "objects": {
+   "legend": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "false"
+        }
+       }
+      },
+      "position": {
+       "expr": {
+        "Literal": {
+         "Value": "'Top'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "lineStyles": [
+    {
+     "properties": {
+      "strokeWidth": {
+       "expr": {
+        "Literal": {
+         "Value": "3L"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

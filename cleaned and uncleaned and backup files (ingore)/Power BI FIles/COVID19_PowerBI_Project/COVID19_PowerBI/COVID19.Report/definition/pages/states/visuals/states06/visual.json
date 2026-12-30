@@ -1,0 +1,205 @@
+{
+ "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.4.0/schema.json",
+ "name": "states06",
+ "position": {
+  "x": 820,
+  "y": 218,
+  "z": 6,
+  "width": 440,
+  "height": 490,
+  "tabOrder": 6
+ },
+ "visual": {
+  "visualType": "tableEx",
+  "query": {
+   "queryState": {
+    "Values": {
+     "projections": [
+      {
+       "field": {
+        "Column": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "DimState"
+          }
+         },
+         "Property": "State"
+        }
+       },
+       "queryRef": "DimState.State",
+       "nativeQueryRef": "State"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Confirmed Cases"
+        }
+       },
+       "queryRef": "FactCases.Confirmed Cases",
+       "nativeQueryRef": "Confirmed Cases"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Active Cases"
+        }
+       },
+       "queryRef": "FactCases.Active Cases",
+       "nativeQueryRef": "Active Cases"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Total Deaths"
+        }
+       },
+       "queryRef": "FactCases.Total Deaths",
+       "nativeQueryRef": "Total Deaths"
+      },
+      {
+       "field": {
+        "Measure": {
+         "Expression": {
+          "SourceRef": {
+           "Entity": "FactCases"
+          }
+         },
+         "Property": "Death Rate"
+        }
+       },
+       "queryRef": "FactCases.Death Rate",
+       "nativeQueryRef": "Death Rate"
+      }
+     ]
+    }
+   },
+   "sortDefinition": {
+    "sort": [
+     {
+      "field": {
+       "Measure": {
+        "Expression": {
+         "SourceRef": {
+          "Entity": "FactCases"
+         }
+        },
+        "Property": "Confirmed Cases"
+       }
+      },
+      "direction": "Descending"
+     }
+    ]
+   }
+  },
+  "visualContainerObjects": {
+   "title": [
+    {
+     "properties": {
+      "show": {
+       "expr": {
+        "Literal": {
+         "Value": "true"
+        }
+       }
+      },
+      "text": {
+       "expr": {
+        "Literal": {
+         "Value": "'State summary'"
+        }
+       }
+      }
+     }
+    }
+   ],
+   "general": [
+    {
+     "properties": {
+      "altText": {
+       "expr": {
+        "Literal": {
+         "Value": "'State summary'"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "objects": {
+   "columnHeaders": [
+    {
+     "properties": {
+      "fontColor": {
+       "solid": {
+        "color": {
+         "expr": {
+          "Literal": {
+           "Value": "'#FFFFFF'"
+          }
+         }
+        }
+       }
+      },
+      "backColor": {
+       "solid": {
+        "color": {
+         "expr": {
+          "Literal": {
+           "Value": "'#102A43'"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ],
+   "values": [
+    {
+     "properties": {
+      "backColorSecondary": {
+       "solid": {
+        "color": {
+         "expr": {
+          "Literal": {
+           "Value": "'#EEF3F8'"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ],
+   "grid": [
+    {
+     "properties": {
+      "rowPadding": {
+       "expr": {
+        "Literal": {
+         "Value": "3L"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}
