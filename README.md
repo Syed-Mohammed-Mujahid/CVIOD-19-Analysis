@@ -11,6 +11,13 @@ Cleaning and exploratory analysis of India's COVID-19 data in Python, followed b
 | Vaccination | Dose trends, vaccine and gender split, doses by state |
 | Testing | Samples tested, positivity rate and last report dates |
 
+## Preview
+
+![Overview](images/Overview.png)
+![States](images/states.png)
+![Vaccination](images/Vaccination.png)
+![Testing](images/Testing.png)
+
 ## Key figures
 
 | Metric | Value | Data up to |
@@ -65,4 +72,4 @@ Cleaning and exploratory analysis of India's COVID-19 data in Python, followed b
 
 ## Author
 
-*Your name, LinkedIn and email*
+*Syed Mohammed Mujahid/syed.mohammed.mujahid1@gmail*
