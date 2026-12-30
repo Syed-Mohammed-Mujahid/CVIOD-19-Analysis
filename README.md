@@ -13,10 +13,10 @@ Cleaning and exploratory analysis of India's COVID-19 data in Python, followed b
 
 ## Preview
 
-![Overview](images/Overview.png)
-![States](images/states.png)
-![Vaccination](images/Vaccination.png)
-![Testing](images/Testing.png)
+![Overview](IMAGES/Overview.png)
+![States](IMAGES/states.png)
+![Vaccination](IMAGES/Vaccination.png)
+![Testing](IMAGES/Testing.png)
 
 ## Key figures
 
